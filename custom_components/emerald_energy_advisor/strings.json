@@ -1,0 +1,61 @@
+{
+  "config": {
+    "abort": {
+      "already_configured": "This Electricity Advisor is already configured.",
+      "not_connectable": "The discovered advertisement cannot be used for an active Bluetooth connection."
+    },
+    "error": {
+      "invalid_address": "Enter a Bluetooth MAC address such as 30:1B:97:01:02:03.",
+      "invalid_pairing_code": "Enter exactly six digits.",
+      "invalid_pulse_rate": "Enter a positive whole number."
+    },
+    "step": {
+      "bluetooth_confirm": {
+        "title": "Discover Emerald Electricity Advisor"
+      },
+      "credentials": {
+        "data": {
+          "pairing_code": "Pairing code",
+          "pulses_per_kwh": "Meter pulses per kWh"
+        },
+        "data_description": {
+          "pairing_code": "The six-digit code printed on the advisor (usually the last six serial-number digits).",
+          "pulses_per_kwh": "The impulse rate printed on the electricity meter, commonly 1000 imp/kWh."
+        },
+        "description": "Enter the Bluetooth credentials for {name}.",
+        "title": "Configure Electricity Advisor"
+      },
+      "user": {
+        "data": {
+          "address": "Bluetooth address"
+        },
+        "description": "Enter the MAC address printed on the Electricity Advisor if it was not discovered automatically.",
+        "title": "Add Emerald Electricity Advisor"
+      }
+    }
+  },
+  "options": {
+    "error": {
+      "invalid_pairing_code": "Enter exactly six digits.",
+      "invalid_pulse_rate": "Enter a positive whole number."
+    },
+    "step": {
+      "init": {
+        "data": {
+          "pairing_code": "Pairing code",
+          "pulses_per_kwh": "Meter pulses per kWh"
+        },
+        "title": "Update Electricity Advisor settings"
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "battery": {"name": "Battery"},
+      "daily_energy": {"name": "Daily energy"},
+      "energy": {"name": "Energy"},
+      "last_sample": {"name": "Last sample"},
+      "power": {"name": "Power"}
+    }
+  }
+}
